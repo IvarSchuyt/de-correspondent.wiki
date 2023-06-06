@@ -1,10 +1,15 @@
 # Analyse
 ## Debriefing
 Ivar Schuyt
+
 Datum: 05-06-2023
+
 Project: Sprint 12 – Proof of concept
+
 Opdrachtgever: De Correspondent
+
 Datum oplevering: 22-6-2023
+
 Versie 1.0
 
 ### Contact
