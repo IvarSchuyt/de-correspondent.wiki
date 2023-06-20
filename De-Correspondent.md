@@ -1,4 +1,5 @@
 # Analyse
+Ik begon deze sprint met een bezoek bij de Correspondent. We kregen hier een briefing over wat er van ons verwacht werd.
 ## Ideeën sparren
 ![image](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/6b13f59f-aa5a-4625-b369-e4c362eefdf0)
 
