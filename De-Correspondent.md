@@ -37,6 +37,9 @@ Ik begon de bouwfase met het maken van een skelet voor de site. Ik zorgde dat de
 ![image](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/c44670ae-3e0c-43bb-922f-f6b304d70576)
 ![image](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/e943ca66-56fb-417a-bfb8-8ff5be012b63)
 
+![image](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/ef147d4a-2518-43d9-963c-8999a9d72910)
+
+
 
 
 # Oplevering
