@@ -10,6 +10,7 @@ Stefan had een afspraak gemaakt met Robert Spier om te praten over zijn podcast-
 
 # Ontwerpen
 ## Sitemap
+De eerste dag dat ik op school was, begon ik met het maken van een sitemap. Dit deed ik om wat overzicht voor mezelf te creëren voordat ik begon met het maken van schetsen. 
 ![IMG_0117](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/0359af4a-29c0-4595-9400-0e0b865c77df)
 
 ## Breakdown
