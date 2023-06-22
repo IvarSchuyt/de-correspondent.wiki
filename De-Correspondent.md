@@ -33,6 +33,8 @@ Ik had na het maken van de zes schetsen mijn twee favoriete ontwerpen in Figma m
 
 # Bouwen
 ![image](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/c44670ae-3e0c-43bb-922f-f6b304d70576)
+![image](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/e943ca66-56fb-417a-bfb8-8ff5be012b63)
+
 
 
 # Oplevering
