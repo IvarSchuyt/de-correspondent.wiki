@@ -1,5 +1,9 @@
 # Analyse
 Ik begon deze sprint met een bezoek bij de Correspondent. We kregen hier een briefing over wat er van ons verwacht werd.
+Hier vind je de link naar de volledige debriefing: https://github.com/IvarSchuyt/de-correspondent/wiki/Debriefing
+
+Na de briefing kregen we allemaal een gratis abonnement voor drie maanden zodat we toegang hadden tot de bestaande podcast-app. Toen ik de app opende keek ik meteen naar de opmaak en dacht ik na over hoe ik dat met CSS na kon maken. Tijdens de briefing kregen we uitleg over de JSON bestanden die we gingen gebruiken. Ik wist dat ik dit lastig ging vinden dus mijn focus lag vanaf het begin al meer bij het uiterlijk van de site dan de diepgang met API-gebruik.
+
 ## Ideeën sparren
 ![image](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/6b13f59f-aa5a-4625-b369-e4c362eefdf0)
 
