@@ -39,8 +39,9 @@ Ik begon de bouwfase met het maken van een skelet voor de site. Ik zorgde dat de
 
 ![image](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/ef147d4a-2518-43d9-963c-8999a9d72910)
 
-
-
+# Integreren
+Mijn site is live gezet met adaptable.io.
+# Testen
 
 # Oplevering
 ![MicrosoftTeams-image (2)](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/5de945c4-e239-4588-8a43-70f3841a33f5)
