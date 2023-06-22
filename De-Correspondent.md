@@ -44,8 +44,11 @@ De site is live gezet met adaptable.io.
 
 # Testen
 Ik heb deze sprint mijn best gedaan om op de toegankelijkheid en performance van mijn site te letten. Na een aantal keer testen ben ik uiteindelijk best trots op mijn score.
+
 ![image](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/568893a6-f6bb-4d09-a7dd-f71430a05d4b)
 ![image](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/8066dd7c-527a-416f-8795-958052512b31)
+
+Ook heb ik de site constant getest om te zien of het responsive was. De mobiele versie en de desktopversie werken beide goed, alleen heb ik wat meer kunnen werken aan de afmetingen die daartussen zitten (tablet bijvoorbeeld).
 
 
 
