@@ -27,5 +27,9 @@ Na het maken van de sitemap wilde ik nog meer overzicht en duidelijkheid hebben,
 ![image](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/6c7cd3de-0bda-4178-b383-fe1609bd73ee)
 ![image](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/0fe307e7-d6b6-438e-840a-e56fc63513ae)
 
+# Bouwen
+![image](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/c44670ae-3e0c-43bb-922f-f6b304d70576)
+
+
 # Oplevering
 ![MicrosoftTeams-image (2)](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/5de945c4-e239-4588-8a43-70f3841a33f5)
