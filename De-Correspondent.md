@@ -16,3 +16,6 @@ Ik begon deze sprint met een bezoek bij de Correspondent. We kregen hier een bri
 
 ## Breakdown
 ![image](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/63e424e5-eafa-43f7-91d4-4bcd3f01e1f7)
+
+# Oplevering
+![MicrosoftTeams-image (2)](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/5de945c4-e239-4588-8a43-70f3841a33f5)
