@@ -40,8 +40,14 @@ Ik begon de bouwfase met het maken van een skelet voor de site. Ik zorgde dat de
 ![image](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/ef147d4a-2518-43d9-963c-8999a9d72910)
 
 # Integreren
-Mijn site is live gezet met adaptable.io.
+De site is live gezet met adaptable.io.
+
 # Testen
+Ik heb deze sprint mijn best gedaan om op de toegankelijkheid en performance van mijn site te letten. Na een aantal keer testen ben ik uiteindelijk best trots op mijn score.
+![image](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/568893a6-f6bb-4d09-a7dd-f71430a05d4b)
+![image](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/8066dd7c-527a-416f-8795-958052512b31)
+
+
 
 # Oplevering
 ![MicrosoftTeams-image (2)](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/5de945c4-e239-4588-8a43-70f3841a33f5)
