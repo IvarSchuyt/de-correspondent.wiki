@@ -15,6 +15,8 @@ De eerste dag dat ik op school was, begon ik met het maken van een sitemap. Dit 
 ![IMG_0117](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/0359af4a-29c0-4595-9400-0e0b865c77df)
 
 ## Breakdown
+Na het maken van de sitemap wilde ik nog meer overzicht en duidelijkheid hebben, zodat ik een duidelijk plan kon maken voor mezelf. Ik heb hiervoor Figjam gebruikt, omdat het een van mijn eerste keren Figma gebruiken was ziet het er nog een beetje primitief uit. Desondanks het gekrabbel heeft de schets mij wel enorm geholpen bij het opzetten van de site.
+
 ![image](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/63e424e5-eafa-43f7-91d4-4bcd3f01e1f7)
 
 ## Zero state (mobile > desktop)
