@@ -1,7 +1,7 @@
 # Analyse
 Ik begon deze sprint met een bezoek bij de Correspondent. We kregen hier een briefing over wat er van ons verwacht werd.
 Hier vind je de link naar de volledige debriefing: https://github.com/IvarSchuyt/de-correspondent/wiki/Debriefing
-Na het maken van de debriefing was de opdracht duidelijk voor me: "Aan ons is de taak om van deze app een webapplicatie te maken. Ook moeten we de app aanpassen om voor desktop te werken en zelf dus bedenken hoe we dat het best kunnen doen. De nadruk bij deze opdracht ligt op toegankelijkheid".
+Na het maken van de debriefing was de opdracht duidelijk: "Aan ons is de taak om van deze app een webapplicatie te maken. Ook moeten we de app aanpassen om voor desktop te werken en zelf dus bedenken hoe we dat het best kunnen doen. De nadruk bij deze opdracht ligt op toegankelijkheid".
 
 Na de briefing kregen we allemaal een gratis abonnement voor drie maanden zodat we toegang hadden tot de bestaande podcast-app. Toen ik de app opende keek ik meteen naar de opmaak en dacht ik na over hoe ik dat met CSS na kon maken. Tijdens de briefing kregen we uitleg over de JSON bestanden die we gingen gebruiken. Ik wist dat ik dit lastig ging vinden dus mijn focus lag vanaf het begin al meer bij het uiterlijk van de site dan de diepgang met API-gebruik.
 
