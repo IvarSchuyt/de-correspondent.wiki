@@ -5,7 +5,7 @@ Hier vind je de link naar de volledige debriefing: https://github.com/IvarSchuyt
 Na de briefing kregen we allemaal een gratis abonnement voor drie maanden zodat we toegang hadden tot de bestaande podcast-app. Toen ik de app opende keek ik meteen naar de opmaak en dacht ik na over hoe ik dat met CSS na kon maken. Tijdens de briefing kregen we uitleg over de JSON bestanden die we gingen gebruiken. Ik wist dat ik dit lastig ging vinden dus mijn focus lag vanaf het begin al meer bij het uiterlijk van de site dan de diepgang met API-gebruik.
 
 ## Ideeën sparren
-Stefan had een afspraak gemaakt met Robert Spier om te praten over zijn podcast-project. Robert vertelde dat hij een systeem in python heeft gemaakt die live ondertiteling genereert voor podcasts.
+Stefan had een afspraak gemaakt met Robert Spier om te praten over zijn podcast-project. Robert vertelde dat hij een systeem in python heeft gemaakt die live ondertiteling genereert voor podcasts. Ik heb hier niet heel veel nieuwe ideeën uitgehaald voor mijn site, maar het was wel een interessant en leerzaam gesprek.
 ![image](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/6b13f59f-aa5a-4625-b369-e4c362eefdf0)
 
 # Ontwerpen
