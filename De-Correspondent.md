@@ -51,5 +51,7 @@ Ik heb deze sprint mijn best gedaan om op de toegankelijkheid en performance van
 Ook heb ik de site constant getest om te zien of het responsive was. De mobiele versie en de desktopversie werken beide goed, alleen heb ik wat meer kunnen werken aan de afmetingen die daartussen zitten (tablet bijvoorbeeld).
 
 # Oplevering
-Op 22 juni hadden we de oplevering bij De Correspondent. Het was een redelijk simpele ochtend die bestond uit vier presentaties en telkens wat individuele feedback. We lieten eerst onze site zien en daarna liepen we even door onze HTML en CSS heen. Ik heb twee belangrijke tips meegenomen uit deze oplevering. De eerste was dat ik op sommige momenten, om hiërarchie te bewaren, gebruik kan maken van een screenreader-only class. Op deze manier 
+Op 22 juni hadden we de oplevering bij De Correspondent. Het was een redelijk simpele ochtend die bestond uit vier presentaties en telkens wat individuele feedback. We lieten eerst onze site zien en daarna liepen we even door onze HTML en CSS heen. Ik heb twee belangrijke tips meegenomen uit deze oplevering. De eerste was dat ik op sommige momenten, om hiërarchie te bewaren, gebruik kan maken van een screenreader-only class. Op deze manier kan je meer context creëren voor slechtzienden, zonder te veel tekst in beeld te hebben van je pagina.
+
+
 ![MicrosoftTeams-image (2)](https://github.com/IvarSchuyt/de-correspondent/assets/112855849/5de945c4-e239-4588-8a43-70f3841a33f5)
