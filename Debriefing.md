@@ -31,7 +31,7 @@ De Correspondent heeft een audio-app, maar er zijn eigenlijk te weinig app-devel
 ### Doelstelling
 De Correspondent heeft een audio-app voor mobiele devices. Aan ons is de taak om van deze app een webapplicatie te maken. Ook moeten we de app aanpassen om voor desktop te werken en zelf dus bedenken hoe we dat het best kunnen doen. De nadruk bij deze opdracht ligt op toegankelijkheid.
 
-Oplevering
+### Oplevering
 We hebben drie weken de tijd om een prototype van deze web-app te maken. Het is de bedoeling dat we het aangeboden materiaal uit de JSON-files gebruiken. Ook proberen we dichtbij de originele huisstijl te blijven
 
 Randvoorwaarden
