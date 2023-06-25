@@ -104,6 +104,9 @@ Ik heb deze sprint mijn best gedaan om op de toegankelijkheid en performance van
 
 Ook heb ik de site constant getest om te zien of het responsive was. De mobiele versie en de desktopversie werken beide goed, alleen heb ik wat meer kunnen werken aan de afmetingen die daartussen zitten (tablet bijvoorbeeld).
 
+### SVG tool
+Tijdens het maken van de mobiele site, had ik problemen met het importeren van SVG's. Ik vroeg Justus om hulp en hij raadde me aan om de SVG's inline in te laden, in plaats van ze te importeren. Hij gaf als tip de site 'svgomg.net'. Deze site haalt overbodige code weg zodat de SVG's korten worden.
+
 # Oplevering
 Op 22 juni hadden we de oplevering bij De Correspondent. Het was een redelijk simpele ochtend die bestond uit vier presentaties en telkens wat individuele feedback. We lieten eerst onze site zien en daarna liepen we even door onze HTML en CSS heen. Ik heb twee belangrijke tips meegenomen uit deze oplevering. De eerste was dat ik op sommige momenten, om hiërarchie te bewaren, gebruik kan maken van een screenreader-only class. Op deze manier kan je meer context creëren voor slechtzienden, zonder te veel tekst in beeld te hebben van je pagina. De tweede tip was het opsplitsen van CSS net als je dat doet bij EJS met partials. De rede daarachter was dat als je met frameworks gaat werken, je nog meer in componenten denkt en dus ook je CSS wilt gaan opsplitsen.
 
